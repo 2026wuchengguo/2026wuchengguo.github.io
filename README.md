@@ -4,6 +4,8 @@
 
 一个纯前端的服装电商演示网站：商品浏览、搜索筛选、商品详情、本地购物车、登录注册、下单与支付全部在浏览器中完成，不需要后端服务和数据库。
 
+**线上地址（已部署）：** https://2026wuchengguo.github.io
+
 ## 功能清单
 
 - 首页：8 件商品展示，按名称搜索，按类别（衣服 / 帽子 / 鞋）和风格（时尚 / 休闲 / 正式 / 运动）筛选，价格排序
@@ -65,21 +67,13 @@ npx http-server -p 8080
 
 > 所有账号、购物车、订单都保存在当前浏览器的 localStorage 中，清除浏览器数据后会恢复初始状态。
 
-## 部署到 GitHub Pages（可选加分项）
+## 部署信息
 
-1. 在 GitHub 新建仓库，仓库名必须是 **`2026-front-final-project`**，不要勾选初始化 README。
-2. 在项目根目录执行：
-
-```powershell
-git init -b main
-git add .
-git commit -m "期末静态网站：网上衣橱"
-git remote add origin https://github.com/<你的用户名>/2026-front-final-project.git
-git push -u origin main
-```
-
-3. 打开仓库 `Settings → Pages`，Source 选择 `Deploy from a branch`，分支选 `main`、目录选 `/ (root)`，保存。
-4. 等待 1–2 分钟后访问 `https://<你的用户名>.github.io/2026-front-final-project/`。
+- 线上地址：https://2026wuchengguo.github.io （GitHub Pages）
+- Gitee 仓库：https://gitee.com/wuchengguo2602/2026-front-final-project
+- GitHub 仓库：https://github.com/2026wuchengguo/2026wuchengguo.github.io
+- 发布流程：提交到 Gitee → 仓库镜像（Push，Gitee → GitHub）同步到 GitHub → GitHub Pages 自动构建
+- 更新方法：Gitee 提交后在仓库「管理 → 仓库镜像管理」点「更新」（同一镜像两次至少间隔 5 分钟），1~3 分钟后线上生效
 
 本站全部使用相对路径，无构建步骤，可直接部署到任何静态托管（GitHub Pages、Netlify、Vercel、Cloudflare Pages）。
 
