@@ -438,6 +438,12 @@ input, select { font: inherit; color: inherit; }
   background: #efe7db;
 }
 
+.detail-media img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
 .detail-info h1 {
   font-family: var(--serif);
   font-weight: 500;

@@ -21,7 +21,7 @@
 - HTML5 + CSS3（Flex / Grid、CSS 变量、媒体查询）
 - 原生 JavaScript（ES6，无框架、无构建步骤）
 - localStorage 持久化购物车、账号、订单数据
-- 商品图片为自绘 SVG，本地加载，无外部依赖
+- 商品图片来自 Pexels 免费图库，已下载到本地 assets/img，无外链依赖
 
 ## 目录结构
 
@@ -43,7 +43,7 @@
 │   ├── login.js        登录注册
 │   └── orders.js       订单
 └── assets/
-    └── img/            8 张商品 SVG 图片
+    └── img/            8 张商品照片（JPG，来源 Pexels）
 ```
 
 ## 运行方式
@@ -76,6 +76,10 @@ npx http-server -p 8080
 - 更新方法：Gitee 提交后在仓库「管理 → 仓库镜像管理」点「更新」（同一镜像两次至少间隔 5 分钟），1~3 分钟后线上生效
 
 本站全部使用相对路径，无构建步骤，可直接部署到任何静态托管（GitHub Pages、Netlify、Vercel、Cloudflare Pages）。
+
+## 图片来源
+
+8 张商品照片均来自 [Pexels](https://www.pexels.com/) 免费图库（Pexels License，可免费用于商业与非商业用途），已下载到 `assets/img`，不依赖外部链接。
 
 ## 常见问题
 
