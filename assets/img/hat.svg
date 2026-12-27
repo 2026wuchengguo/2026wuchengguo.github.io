@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="遮阳帽">
+  <rect width="600" height="600" fill="#f1ece3"/>
+  <circle cx="300" cy="300" r="205" fill="#e8dfd1"/>
+  <ellipse cx="300" cy="486" rx="150" ry="16" fill="#d8cbb8"/>
+  <path d="M235 306 Q235 186 300 186 Q365 186 365 306 Z" fill="#d9b26a"/>
+  <ellipse cx="300" cy="306" rx="158" ry="44" fill="#e3c184"/>
+  <ellipse cx="300" cy="301" rx="158" ry="44" fill="none" stroke="#b98f45" stroke-width="4"/>
+  <path d="M236 296 Q300 320 364 296" fill="none" stroke="#8d6a2f" stroke-width="12" opacity="0.85"/>
+  <path d="M262 282 Q262 206 300 206 Q338 206 338 282" fill="none" stroke="#c9a05a" stroke-width="3" opacity="0.8"/>
+</svg>

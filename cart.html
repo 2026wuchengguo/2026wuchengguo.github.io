@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>购物车 · 网上衣橱</title>
+  <meta name="description" content="查看购物车商品，调整数量、删除商品并结算下单。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container cart-page">
+    <h1 class="page-title">购物车</h1>
+
+    <div class="cart-layout" id="cartLayout">
+      <div class="cart-list" id="cartList"></div>
+
+      <aside class="cart-summary">
+        <h2>订单摘要</h2>
+        <div class="summary-row">
+          <span>商品件数</span>
+          <strong id="summaryCount">0</strong>
+        </div>
+        <div class="summary-row total">
+          <span>合计</span>
+          <strong id="summaryTotal">0.00</strong>
+        </div>
+        <button class="btn btn-accent btn-block" id="checkoutBtn">去结算</button>
+        <a class="btn btn-ghost btn-block" href="index.html">继续购物</a>
+      </aside>
+    </div>
+
+    <div class="empty" id="cartEmpty" hidden>
+      购物车还是空的，<a href="index.html">去逛逛</a>。
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

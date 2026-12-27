@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="连衣裙">
+  <rect width="600" height="600" fill="#f1ece3"/>
+  <circle cx="300" cy="300" r="205" fill="#e8dfd1"/>
+  <ellipse cx="300" cy="512" rx="140" ry="16" fill="#d8cbb8"/>
+  <path d="M258 150 L282 142 L286 186 L314 186 L318 142 L342 150 L352 292 L248 292 Z" fill="#b4552f"/>
+  <path d="M248 292 L352 292 L424 486 Q300 520 176 486 Z" fill="#b4552f"/>
+  <path d="M258 150 Q300 172 342 150" fill="none" stroke="#8f3f22" stroke-width="6" stroke-linecap="round"/>
+  <path d="M248 292 Q300 306 352 292" fill="none" stroke="#8f3f22" stroke-width="6"/>
+  <path d="M238 350 Q300 372 362 350 M222 412 Q300 436 378 412" fill="none" stroke="#a14b29" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+</svg>

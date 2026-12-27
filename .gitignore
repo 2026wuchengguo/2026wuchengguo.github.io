@@ -1,0 +1,16 @@
+# 编辑器
+.vscode/
+.idea/
+*.iml
+
+# 依赖与构建产物
+node_modules/
+dist/
+
+# 系统与日志
+.DS_Store
+Thumbs.db
+*.log
+
+# 压缩包
+*.zip

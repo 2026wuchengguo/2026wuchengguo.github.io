@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>网上衣橱 · 首页</title>
+  <meta name="description" content="网上衣橱静态版：衣服、帽子、鞋履精选单品，支持搜索、分类筛选与本地购物车。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <!-- 首屏 -->
+    <section class="container hero">
+      <div class="hero-copy">
+        <p class="eyebrow">2026 AUTUMN COLLECTION</p>
+        <h1>把日常穿成<br>自己的样子</h1>
+        <p class="hero-desc">
+          八件精选单品，覆盖衣服、帽子与鞋履。按类别和风格筛选，加入购物车，
+          所有操作都在浏览器本地完成。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#catalog">开始选购</a>
+          <a class="btn btn-ghost" href="login.html">登录 / 注册</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span class="hero-glyph">衣</span>
+        <span class="hero-caption">WARDROBE · 2026</span>
+      </div>
+    </section>
+
+    <!-- 商品目录 -->
+    <section class="container catalog" id="catalog">
+      <div class="section-head">
+        <div>
+          <h2>全部单品</h2>
+          <p>点击商品查看详情，选择尺码后加入购物车</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索商品名称，例如：连衣裙" autocomplete="off">
+        </div>
+        <div class="toolbar-row">
+          <div class="filter-group">
+            <span class="filter-label">类别</span>
+            <div class="chips" id="typeChips"></div>
+          </div>
+          <div class="filter-group">
+            <span class="filter-label">风格</span>
+            <div class="chips" id="styleChips"></div>
+          </div>
+          <select class="sort-select" id="sortSelect" aria-label="排序方式">
+            <option value="default">默认排序</option>
+            <option value="price-asc">价格从低到高</option>
+            <option value="price-desc">价格从高到低</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="result-count" id="resultCount"></p>
+      <div class="product-grid" id="productGrid"></div>
+      <div class="empty" id="emptyState" hidden>
+        没有找到符合条件的商品，换个关键词试试，或<a href="#" id="resetFilter">重置筛选</a>。
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

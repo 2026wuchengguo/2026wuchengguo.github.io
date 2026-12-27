@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="运动鞋">
+  <rect width="600" height="600" fill="#f1ece3"/>
+  <circle cx="300" cy="300" r="205" fill="#e8dfd1"/>
+  <ellipse cx="300" cy="470" rx="165" ry="16" fill="#d8cbb8"/>
+  <path d="M162 388 Q172 336 230 322 L300 338 Q356 348 402 374 Q432 390 430 410 L176 410 Q158 406 162 388 Z" fill="#f7f4ec" stroke="#c9bfae" stroke-width="3"/>
+  <path d="M160 408 L430 408 Q448 408 448 422 Q448 436 430 436 L172 436 Q154 436 154 422 Q154 408 160 408 Z" fill="#2c3a4a"/>
+  <path d="M230 322 Q268 352 240 398 M286 332 Q322 360 300 404" fill="none" stroke="#b9ad99" stroke-width="4" stroke-linecap="round"/>
+  <path d="M206 356 Q268 380 340 366" fill="none" stroke="#3f5d7a" stroke-width="6" stroke-linecap="round"/>
+  <path d="M360 376 L414 396" stroke="#3f5d7a" stroke-width="6" stroke-linecap="round"/>
+  <path d="M182 424 L420 424" stroke="#1e2935" stroke-width="3" opacity="0.6"/>
+</svg>

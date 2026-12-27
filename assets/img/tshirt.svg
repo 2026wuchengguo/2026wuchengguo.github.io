@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="纯棉T恤">
+  <rect width="600" height="600" fill="#f1ece3"/>
+  <circle cx="300" cy="300" r="205" fill="#e8dfd1"/>
+  <ellipse cx="300" cy="510" rx="135" ry="16" fill="#d8cbb8"/>
+  <path d="M230 176 L276 160 L300 196 L324 160 L370 176 L402 258 L362 278 L362 462 L238 462 L238 278 L198 258 Z" fill="#7f8f6f"/>
+  <path d="M276 160 Q300 190 324 160" fill="none" stroke="#68795a" stroke-width="7" stroke-linecap="round"/>
+  <path d="M238 278 L198 258 M362 278 L402 258" stroke="#68795a" stroke-width="3" opacity="0.6"/>
+  <path d="M300 210 L300 456" stroke="#718361" stroke-width="2" opacity="0.5"/>
+</svg>

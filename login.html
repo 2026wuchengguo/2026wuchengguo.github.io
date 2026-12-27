@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>登录 / 注册 · 网上衣橱</title>
+  <meta name="description" content="登录或注册网上衣橱账号（静态演示，数据保存在浏览器本地）。">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main class="container auth-page">
+    <div class="auth-card">
+      <div class="auth-tabs">
+        <button class="tab active" data-tab="login">登录</button>
+        <button class="tab" data-tab="register">注册</button>
+      </div>
+
+      <form id="loginForm">
+        <div class="form-field">
+          <label for="loginAccount">账号（学号或手机号）</label>
+          <input id="loginAccount" type="text" placeholder="请输入学号或手机号" autocomplete="username">
+        </div>
+        <div class="form-field">
+          <label for="loginPassword">密码</label>
+          <input id="loginPassword" type="password" placeholder="请输入密码" autocomplete="current-password">
+        </div>
+        <button class="btn btn-primary btn-block" type="submit">登录</button>
+      </form>
+
+      <form id="registerForm" hidden>
+        <div class="form-field">
+          <label for="regName">学号</label>
+          <input id="regName" type="text" placeholder="请输入学号" autocomplete="username">
+        </div>
+        <div class="form-field">
+          <label for="regPassword">密码</label>
+          <input id="regPassword" type="password" placeholder="请设置密码" autocomplete="new-password">
+        </div>
+        <div class="form-field">
+          <label for="regPhone">手机号</label>
+          <input id="regPhone" type="text" placeholder="请输入手机号">
+        </div>
+        <div class="form-field">
+          <label for="regAddress">收货地址</label>
+          <input id="regAddress" type="text" placeholder="例如：兰州市安宁区">
+        </div>
+        <button class="btn btn-primary btn-block" type="submit">注册并登录</button>
+      </form>
+
+      <p class="tip">演示账号：2636030223 / 123456。本站为静态演示，账号和订单都保存在本浏览器，清除浏览器数据后会重置。</p>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="皮鞋">
+  <rect width="600" height="600" fill="#f1ece3"/>
+  <circle cx="300" cy="300" r="205" fill="#e8dfd1"/>
+  <ellipse cx="300" cy="470" rx="165" ry="16" fill="#d8cbb8"/>
+  <path d="M158 392 Q166 332 236 318 L300 334 Q362 344 408 378 Q448 400 442 420 L178 420 Q156 414 158 392 Z" fill="#4a3226"/>
+  <path d="M158 414 L442 414 Q452 414 452 424 Q452 436 438 436 L168 436 Q152 436 152 424 Q152 414 158 414 Z" fill="#2f2018"/>
+  <path d="M236 318 Q262 306 292 314" fill="none" stroke="#6b4a37" stroke-width="5" stroke-linecap="round"/>
+  <path d="M254 352 Q300 370 346 352" fill="none" stroke="#6b4a37" stroke-width="4"/>
+  <path d="M246 372 Q300 392 354 372" fill="none" stroke="#6b4a37" stroke-width="4"/>
+  <path d="M196 336 Q214 352 200 372 M222 328 Q240 344 226 366" fill="none" stroke="#6b4a37" stroke-width="3"/>
+</svg>
